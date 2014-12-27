@@ -1,9 +1,9 @@
-## //Баги:
+## //Bugs:
 * Nothing yet.
 
 ***
 
-## //Идеи:
+## //Ideas:
 * Nothing yet.
 
 ***
