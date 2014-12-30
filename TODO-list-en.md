@@ -4,7 +4,7 @@
 ***
 
 ## //Ideas:
-* Nothing yet.
+* Hide voice generators in duels-dungeons with no-voice rule.
 
 ***
 
