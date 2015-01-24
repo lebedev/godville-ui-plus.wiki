@@ -1,5 +1,5 @@
 ## //Bugs:
-* Nothing yet.
+* Untranslated "opens in a new tab" text.
 
 ***
 
